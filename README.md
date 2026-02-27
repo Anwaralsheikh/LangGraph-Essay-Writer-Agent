@@ -26,7 +26,7 @@ LangGraph-Essay-Writer/
 
 ---
 
-## 🚀 Evolution Across Notebooks
+##  Evolution Across Notebooks
 
 ### Notebook 1 — Basic Essay Writer
 - Single model (`llama-3.3-70b`) for all nodes
@@ -49,7 +49,7 @@ LangGraph-Essay-Writer/
 
 ---
 
-## 🔄 Graph Flow
+##  Graph Flow
 
 ```
 START → planner → research_plan → generate
@@ -72,7 +72,7 @@ START → planner → research_plan → generate
 
 ---
 
-## ⚙️ Setup
+##  Setup
 
 ### 1. Clone the repo
 ```bash
@@ -100,7 +100,7 @@ python notebook_3_react_sources/essay_writer_react.py
 
 ---
 
-## 🔑 Required API Keys
+##  Required API Keys
 
 | Key | Where to get |
 |---|---|
@@ -109,7 +109,7 @@ python notebook_3_react_sources/essay_writer_react.py
 
 ---
 
-## 🤖 Models Used
+##  Models Used
 
 | Model | Used for | Notes |
 |---|---|---|
@@ -119,7 +119,7 @@ python notebook_3_react_sources/essay_writer_react.py
 
 ---
 
-## 💡 Key Concepts
+##  Key Concepts
 
 **Why two models?**
 The writer model needs speed; the reflection model needs deep reasoning. Using a reasoning model only for critique gives quality without paying the cost on every node.
