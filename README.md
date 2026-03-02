@@ -1,10 +1,10 @@
-# 📝 LangGraph Essay Writer Agent
+# LangGraph Essay Writer Agent
 
 An autonomous essay writing agent built with **LangGraph** that plans, researches, writes, and self-improves essays through iterative reflection cycles.
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 LangGraph-Essay-Writer/
@@ -74,15 +74,39 @@ START → planner → research_plan → generate
 
 ##  Setup
 
-### 1. Clone the repo
+### 1.Install UV to Manage Python Projects
+
+[UV](https://docs.astral.sh/uv/) is a python project manager that replaces pip, poetry, pyenv, and more. It's 10-100x faster than pip and I recommend using it for all of your python projects.
+
+For MacOS it's easiest to install with homebrew:
+
+```bash
+brew install uv
+```
+
+For MacOS and Linux you can also run the following curl command:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+ ```
+
+For Windows using irm:
+
+```bash
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+There are several other ways to install uv. For more information, see the uv [documentation](https://docs.astral.sh/uv/getting-started/installation/).
+
+### 2. Clone the repo
 ```bash
 git clone https://github.com/your-username/LangGraph-Essay-Writer.git
 cd LangGraph-Essay-Writer
 ```
 
-### 2. Install dependencies
+### 3. Install dependencies
 ```bash
-pip install -r requirements.txt
+uv sync
 ```
 
 ### 3. Configure environment variables
